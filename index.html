@@ -117,7 +117,118 @@
             padding: 30px;
             background: #040d1c;
             border-top: 3px solid #138808;
-        }
+        }body {
+    background: #080f1e;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(16, 28, 48, 0.95);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #ffffff15;
+}
+
+.hero {
+    min-height: 580px;
+    background:
+        radial-gradient(
+            circle at top right,
+            #245c9e,
+            transparent 60%
+        ),
+        linear-gradient(135deg, #080f1e, #142c4c);
+}
+
+.hero h1 {
+    font-size: clamp(36px, 7vw, 80px);
+    letter-spacing: -2px;
+    line-height: 1.2;
+}
+
+.btn {
+    border-radius: 30px;
+    padding: 15px 32px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px #ff993344;
+}
+
+section {
+    max-width: 1400px;
+    margin: auto;
+    padding: 70px 8%;
+    scroll-margin-top: 100px;
+}
+
+h2 {
+    font-size: 36px;
+    color: #ffffff;
+    border-left: 5px solid #ff9933;
+    padding-left: 15px;
+}
+
+.cards {
+    gap: 25px;
+}
+
+.card {
+    background: linear-gradient(
+        145deg, #15253e, #101c30
+    );
+    border: 1px solid #ffffff15;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 25px #00000030;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #ff9933;
+    box-shadow: 0 10px 35px #ff993322;
+}
+
+.card p {
+    color: #b5c6df;
+}
+
+.milestone {
+    border-radius: 0 12px 12px 0;
+    background: #101c30;
+    transition: 0.3s;
+}
+
+.milestone:hover {
+    background: #1b3455;
+    transform: translateX(5px);
+}
+
+footer {
+    background: #050a13;
+    padding: 45px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+        text-align: center;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+}
     </style>
 </head>
 
@@ -135,7 +246,7 @@
 
     <header class="hero">
         <p style="color: #ff9933;">
-            THE JOURNEY SINCE 1932
+            THE JOURNEY SINCE 1932,<h1>One Nation. A Billion Dreams.</h1>
         </p>
 
         <h1>History of Indian Cricket</h1>
