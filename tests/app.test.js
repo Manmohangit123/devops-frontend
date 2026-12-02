@@ -22,10 +22,10 @@ describe('Indian Cricket Website Tests', () => {
             .not.toBeNull();
     });
 
-    it('Main heading should exist', () => {
-        expect(document.querySelector('h1'))
-            .not.toBeNull();
-    });
+   it('Main heading should exist', () => {
+    expect(document.querySelector('h100'))
+        .not.toBeNull();
+});
 
     it('Website should contain content sections', () => {
         expect(document.querySelectorAll('section').length)
