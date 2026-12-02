@@ -23,7 +23,7 @@ describe('Indian Cricket Website Tests', () => {
     });
 
    it('Main heading should exist', () => {
-    expect(document.querySelector('h100'))
+    expect(document.querySelector('h1'))
         .not.toBeNull();
 });
 
